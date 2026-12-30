@@ -1,8 +1,8 @@
 <h1 align="center">Yuri Dizon</h1>
 
 <p align="center">
-  <strong>Senior AI Full-Stack Engineer</strong> · Quezon City, Philippines<br>
-  LLM evaluation · Retrieval-augmented generation · AI agents
+  <strong>Senior AI Full-Stack Engineer</strong><br>
+  Quezon City, Philippines
 </p>
 
 <p align="center">
@@ -10,7 +10,21 @@
   <a href="https://github.com/yuri-dizon-45?tab=repositories"><img src="https://img.shields.io/badge/Repositories-172B43?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Repositories"></a>
 </p>
 
-I’ve spent nine years building SaaS products and cloud services. Today I build AI assistants and test how they behave in real workflows. For a policy assistant, that means checking whether the cited policy supports the answer. For an agent handling refunds, it means verifying that each approved refund happens exactly once.
+I build AI assistants and the tests that catch their mistakes. I’ve spent nine years building SaaS products and cloud services, from billing APIs to search systems that help employees find the right HR policy.
+
+My current focus is **LLM evaluation**. I write code repair benchmarks and check whether AI agents carry out the actions they report.
+
+## Selected work
+
+| Project | Engineering results |
+| :--- | :--- |
+| **Code repair benchmark** | I wrote 72 Python and TypeScript tasks and ran tests in parallel on Cloud Run. Evaluation time fell from **84 to 29 minutes** per model. |
+| **HR policy assistant** | I led four engineers in combining PostgreSQL full-text search with pgvector. The share of answers backed by citations rose from **78% to 91%** across 400 questions. |
+| **Billing API** | I added cursor pagination and a composite index on account and date. That cut p95 latency from **1.8 seconds to 620 milliseconds**. |
+
+### Did the refund go through exactly once?
+
+An agent can say “Refund issued” even if it called the payment tool twice. I built an **order management simulator** in Node.js and Express to test for that failure. I compared tool calls in LangSmith with PostgreSQL transaction records to flag duplicate refunds and missing approvals.
 
 ## Tech stack
 
@@ -18,31 +32,18 @@ I’ve spent nine years building SaaS products and cloud services. Today I build
   <img src="https://skillicons.dev/icons?i=py,ts,java,pytorch,fastapi,nodejs,react,nextjs,postgres,redis,docker,kubernetes,aws,azure,gcp,githubactions&amp;perline=8&amp;theme=dark" alt="Python, TypeScript, Java, PyTorch, FastAPI, Node.js, React, Next.js, PostgreSQL, Redis, Docker, Kubernetes, AWS, Azure, Google Cloud, GitHub Actions" width="420">
 </p>
 
-| Focus | Tools |
+<details>
+<summary><strong>Tools by specialty</strong></summary>
+
+| Area | Tools |
 | :--- | :--- |
 | AI and evaluation | LangGraph, LlamaIndex, LangSmith, Ragas, PyTorch |
-| Languages and APIs | Python, TypeScript, Java, SQL, FastAPI, Node.js, Spring Boot |
-| Frontend | React, Next.js |
+| Languages | Python, TypeScript, Java, SQL |
+| Web and APIs | React, Next.js, FastAPI, Node.js, Spring Boot |
 | Data and search | PostgreSQL, pgvector, Redis, Elasticsearch, Pinecone |
 | Cloud and delivery | AWS, Azure, Google Cloud Run, Docker, Kubernetes, Terraform, GitHub Actions |
 
-## Selected work
-
-### HR policy assistant
-
-I led four engineers in building an assistant that searches HR policies by tenant, employee role, and policy version. Combining PostgreSQL full-text search with pgvector raised the share of answers backed by citations **from 78% to 91%** across 400 test questions.
-
-### Code repair benchmark
-
-I wrote **72 Python and TypeScript tasks** to evaluate how well models fix code. Running pytest and Vitest in parallel Docker containers on Google Cloud Run cut evaluation time **from 84 to 29 minutes per model**.
-
-### Order management simulator
-
-I built a simulator with Node.js and Express to test how agents handle orders. By comparing LangSmith traces of tool calls with PostgreSQL records, I could flag duplicate refunds and spot actions taken without approval.
-
-### Billing API
-
-I used idempotency keys to prevent duplicate charges on retries. Cursor pagination and a composite index on account and date brought **p95 latency down from 1.8 seconds to 620 milliseconds**.
+</details>
 
 ## GitHub stats
 
@@ -56,6 +57,4 @@ I used idempotency keys to prevent duplicate charges on retries. Cursor paginati
   <a href="https://github.com/yuri-dizon-45"><img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=yuri-dizon-45&amp;days=30&amp;custom_title=Contributions%20over%20the%20last%2030%20days&amp;bg_color=101C2D&amp;color=BFD3E8&amp;title_color=E6F1FF&amp;line=38BDF8&amp;point=5EEAD4&amp;area=true&amp;area_color=0EA5E9&amp;hide_border=true&amp;radius=10&amp;height=260" alt="Yuri Dizon’s GitHub contributions over the last 30 days" width="100%"></a>
 </p>
 
----
-
-[View my GitHub activity](https://github.com/yuri-dizon-45) · [Browse repositories](https://github.com/yuri-dizon-45?tab=repositories) · [Connect on LinkedIn](https://www.linkedin.com/in/yuri-dizon-45)
+[Browse my repositories](https://github.com/yuri-dizon-45?tab=repositories) · [Connect on LinkedIn](https://www.linkedin.com/in/yuri-dizon-45)
